@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Finance dashboard</title>
+    <link rel="icon" href="assets/logos/logo.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<!-- data-role: who may open this page. data-page: the marked menu item. -->
+<body class="dashboard" data-role="finance" data-page="dashboard">
+<div class="dashboard-layout">
+
+    <!-- The sidebar and the top bar are filled in by js/layout.js -->
+    <aside id="sidebar"></aside>
+
+    <div class="dashboard-main">
+        <header id="topbar"></header>
+
+        <main class="dash-content">
+            <div class="dash-heading">
+                <div><h1>Finance dashboard</h1><p class="muted">Refunds and compensation sent by the Admin.</p></div>
+
+            </div>
+
+            <!-- STARTER PAGE: the module team replaces the content of this page.
+                 The table is filled by js/role-dashboard.js -->
+            <div class="note">Starter page. The full module is developed by the project team.</div>
+            <div class="table-wrap">
+                <table class="data-table">
+                    <thead id="role-table-head"></thead>
+                    <tbody id="role-table-body"></tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</div>
+
+<script src="js/company.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/role-dashboard.js"></script>
+</body>
+</html>

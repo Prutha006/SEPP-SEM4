@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin dashboard</title>
+    <link rel="icon" href="assets/logos/logo.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<!-- data-role: who may open this page. data-page: the marked menu item. -->
+<body class="dashboard" data-role="admin" data-page="dashboard">
+<div class="dashboard-layout">
+
+    <!-- The sidebar and the top bar are filled in by js/layout.js -->
+    <aside id="sidebar"></aside>
+
+    <div class="dashboard-main">
+        <header id="topbar"></header>
+
+        <main class="dash-content">
+            <div class="dash-heading">
+                <div><h1>Dashboard</h1><p class="muted" id="today"></p></div>
+                <div class="button-row">
+                    <a class="btn btn-outline" href="admin-employees.html?add=yes">Add employee</a>
+                    <a class="btn" href="admin-orders.html">Review orders</a>
+                </div>
+            </div>
+
+            <section class="decisions">
+                <h2>Waiting for your decision</h2>
+                <div class="decision-list">
+                    <div class="decision"><span class="decision-number" id="pending-orders"></span><span>order approvals<br><a href="admin-orders.html">Review orders</a></span></div>
+                    <div class="decision"><span class="decision-number" id="pending-registrations"></span><span>customer registrations<br><a href="admin-registrations.html">Review requests</a></span></div>
+                    <div class="decision"><span class="decision-number" id="pending-complaints"></span><span>escalated complaints<br><a href="admin-complaints.html">Review complaints</a></span></div>
+                </div>
+            </section>
+
+            <section class="card totals" id="totals" aria-label="Company totals"></section>
+
+            <div class="dash-columns dash-columns-wide">
+                <section class="card">
+                    <div class="chart-heading"><h2>Orders received each month, 2026</h2><div class="legend"><span>Import</span><span>Export</span></div></div>
+                    <div id="orders-chart"></div>
+                </section>
+                <section class="card">
+                    <h2>Finance, December 2026</h2>
+                    <table class="data-table"><tbody id="finance-rows"></tbody></table>
+                    <br><a href="admin-finance.html">Open financial overview</a>
+                </section>
+            </div>
+
+            <div class="dash-columns">
+                <section class="card">
+                    <h2>Notifications</h2>
+                    <ul class="message-list" id="latest-notifications"></ul>
+                    <br><a href="admin-notifications.html">Open all notifications</a>
+                </section>
+                <section class="card">
+                    <h2>Recent activity</h2>
+                    <ul class="message-list" id="latest-activity"></ul>
+                </section>
+            </div>
+        </main>
+    </div>
+</div>
+
+<script src="js/company.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/admin-dashboard.js"></script>
+</body>
+</html>

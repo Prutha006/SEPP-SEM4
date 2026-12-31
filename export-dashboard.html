@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Export Management | SEPP</title>
+    <link rel="icon" href="assets/logos/logo.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="css/exim-dashboard.css">
+</head>
+<body class="dashboard" data-role="export" data-page="dashboard">
+<div class="dashboard-layout">
+    <aside id="sidebar"></aside>
+    <div class="dashboard-main">
+        <header id="topbar"></header>
+        <main class="dash-content exim-content">
+            <div class="dash-heading">
+                <div><h1>Export Management</h1><p class="muted">Manage export quotations, confirmed orders, invoices, documentation and outbound shipments.</p></div>
+                <span class="exim-demo-tag">PROTOTYPE MODULE</span>
+            </div>
+            <section class="exim-stats" aria-label="Export Management overview">
+                <article class="exim-stat"><span>Total export orders</span><strong>156</strong><small>Illustrative prototype figure</small></article>
+<article class="exim-stat"><span>Pending orders</span><strong>21</strong><small>Illustrative prototype figure</small></article>
+<article class="exim-stat"><span>Active shipments</span><strong>14</strong><small>Illustrative prototype figure</small></article>
+<article class="exim-stat"><span>Delivered orders</span><strong>121</strong><small>Illustrative prototype figure</small></article>
+            </section>
+            <section class="dash-columns dash-columns-wide">
+                <div class="card exim-panel" id="orders">
+                    <div class="exim-panel-heading"><div><h2>Recent export orders</h2><p>Sample records and orders available to this module.</p></div></div>
+                    <div class="table-wrap">
+                        <table class="data-table">
+                            <thead><tr><th>ORDER ID</th><th>CUSTOMER</th><th>PRODUCT</th><th>DATE</th><th>STATUS</th></tr></thead>
+                            <tbody id="exim-order-rows"><tr><td><strong>EX-2026-0148</strong></td><td>Meridian Textiles</td><td>Home textiles</td><td>28 Dec 2026</td><td><span class="badge badge">In transit</span></td></tr><tr><td><strong>EX-2026-0147</strong></td><td>Nova Components</td><td>Electronic parts</td><td>27 Dec 2026</td><td><span class="badge badge-warning">Processing</span></td></tr><tr><td><strong>EX-2026-0146</strong></td><td>Pacific Trade Co.</td><td>Machine parts</td><td>25 Dec 2026</td><td><span class="badge badge-success">Delivered</span></td></tr></tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="card exim-panel" id="updates">
+                    <h2>Recent module updates</h2>
+                    <div id="exim-update-list" class="exim-update-list">
+                        <p class="muted">No updates have been recorded in this browser yet.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="card exim-panel" id="record-update">
+                <div class="exim-panel-heading"><div><h2>Record export update</h2><p>Enter a new operational update for this prototype.</p></div><span class="exim-demo-tag">DEMO FORM</span></div>
+                <form id="exim-update-form" class="exim-form">
+                    
+<div class="exim-field"><label for="exim-order-id">Export order ID</label><input id="exim-order-id" name="orderId" required placeholder="e.g. EX-2026-0149"></div>
+<div class="exim-field"><label for="exim-customer">Customer name</label><input id="exim-customer" name="party" required placeholder="Enter customer name"></div>
+<div class="exim-field"><label for="exim-shipment">Shipment ID</label><input id="exim-shipment" name="shipmentId" placeholder="Enter shipment ID"></div>
+<div class="exim-field"><label for="exim-invoice">Invoice number</label><input id="exim-invoice" name="invoiceNumber" placeholder="Enter invoice number"></div>
+<div class="exim-field"><label for="exim-packing">Packing list number</label><input id="exim-packing" name="packingList" placeholder="Enter packing list number"></div>
+<div class="exim-field"><label for="exim-shipping-date">Shipping date</label><input id="exim-shipping-date" name="shippingDate" type="date"></div>
+<div class="exim-field"><label for="exim-destination">Destination</label><input id="exim-destination" name="destination" placeholder="Enter destination"></div>
+<div class="exim-field"><label for="exim-customs">Customs clearance status</label><select id="exim-customs" name="customsStatus"><option>Pending</option><option>In progress</option><option>Cleared</option></select></div>
+<div class="exim-field"><label for="exim-delivery">Delivery status</label><select id="exim-delivery" name="deliveryStatus"><option>Pending</option><option>In transit</option><option>Delivered</option></select></div>
+<div class="exim-field exim-field-wide"><label for="exim-notes">Update notes</label><textarea id="exim-notes" name="notes" rows="3" placeholder="Enter details of the update or action taken"></textarea></div>
+
+                    <div class="exim-form-actions"><button class="btn" type="submit">Save export update</button></div>
+                </form>
+                <p class="exim-note">Prototype limitation: updates are saved in this browser using local storage. They are not sent to a shared server or database.</p>
+            </section>
+        </main>
+    </div>
+</div>
+<script src="js/company.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/exim-dashboard.js"></script>
+</body>
+</html>

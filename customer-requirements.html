@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Submit import/export requirements | IEMCO</title><link rel="icon" href="assets/logos/logo.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/forms.css"><link rel="stylesheet" href="css/admin.css"></head>
+<body class="dashboard" data-role="customer" data-page="requirements"><div class="dashboard-layout"><aside id="sidebar"></aside><div class="dashboard-main"><header id="topbar"></header>
+<main class="dash-content"><div class="dash-heading"><div><h1>Submit import/export requirements</h1><p class="muted">Tell IEMCO what your company needs. The request will be recorded for review.</p></div></div><section class="card"><form id="requirements-form" class="form-grid">
+<label>Requirement type<select name="type" required><option value="Import">Import</option><option value="Export">Export</option></select></label>
+<label>Product name<input name="product" required placeholder="e.g. Cotton textiles"></label>
+<label>Quantity<input name="quantity" required placeholder="e.g. 5,000 pieces"></label>
+<label>Partner country<input name="partnerCountry" required placeholder="Country"></label>
+<label>Estimated order value (INR)<input name="value" type="number" min="1" required></label>
+<label class="full">Special requirements<textarea name="requirements" rows="4" placeholder="Certificates, packaging, handling or other requirements"></textarea></label>
+<div class="full"><button class="btn" type="submit">Submit requirement</button></div>
+</form><p class="muted">Your request will be sent for Admin review and will appear in your order list.</p></section></main>
+</div></div><script src="js/company.js"></script><script src="js/data.js"></script><script src="js/main.js"></script><script src="js/layout.js"></script><script src="js/admin.js"></script><script src="js/customer.js"></script></body></html>

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Account Manager Dashboard | IEMCO</title><link rel="icon" href="assets/logos/logo.svg">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/forms.css"><link rel="stylesheet" href="css/admin.css"></head>
+<body class="dashboard" data-role="account" data-page="dashboard">
+<div class="dashboard-layout"><aside id="sidebar"></aside><div class="dashboard-main"><header id="topbar"></header><main class="dash-content">
+<div class="dash-heading"><div><h1>Account Manager dashboard</h1><p class="muted">Overview of customer accounts, requirements and follow-up activities.</p></div></div>
+<section class="stats-grid" id="account-stats"></section>
+<section class="dash-columns"><article class="card"><h2>Pending customer requirements</h2><p class="muted">Requirements waiting for review or follow-up.</p><div id="account-pending-list"></div><p><a class="btn btn-outline" href="account-requirements.html">View all requirements</a></p></article>
+<article class="card"><h2>Follow-up reminders</h2><p class="muted">Customer contacts that need attention.</p><div id="account-followup-preview"></div><p><a class="btn btn-outline" href="account-followups.html">Manage follow-ups</a></p></article></section>
+<section class="card"><h2>Recent customer activity</h2><div class="table-wrap"><table class="data-table"><thead><tr><th>Request ID</th><th>Customer</th><th>Type</th><th>Product</th><th>Country</th><th>Date</th><th>Status</th></tr></thead><tbody id="account-recent-orders"></tbody></table></div></section>
+</main></div></div>
+<script src="js/company.js"></script><script src="js/data.js"></script><script src="js/main.js"></script><script src="js/layout.js"></script><script src="js/admin.js"></script><script src="js/account.js"></script>
+</body></html>

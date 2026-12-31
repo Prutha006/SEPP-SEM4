@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Registration requests</title>
+    <link rel="icon" href="assets/logos/logo.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<!-- data-role: who may open this page. data-page: the marked menu item. -->
+<body class="dashboard" data-role="admin" data-page="registrations">
+<div class="dashboard-layout">
+
+    <!-- The sidebar and the top bar are filled in by js/layout.js -->
+    <aside id="sidebar"></aside>
+
+    <div class="dashboard-main">
+        <header id="topbar"></header>
+
+        <main class="dash-content">
+            <div class="dash-heading">
+                <div><h1>Registration requests</h1><p class="muted">Read the submitted information, then approve or reject.</p></div>
+
+            </div>
+
+            <div class="toolbar" id="filters">
+                <button type="button" class="filter-button" data-filter="Pending" aria-pressed="true">Pending</button>
+                <button type="button" class="filter-button" data-filter="Approved" aria-pressed="false">Approved</button>
+                <button type="button" class="filter-button" data-filter="Rejected" aria-pressed="false">Rejected</button>
+                <button type="button" class="filter-button" data-filter="All" aria-pressed="false">All</button>
+            </div>
+
+            <div class="table-wrap">
+                <table class="data-table" id="registration-table">
+                    <thead><tr><th>Request</th><th>Company</th><th>Country</th><th>Requirement</th><th>Sent on</th><th>Status</th><th>Action</th></tr></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</div>
+
+<script src="js/company.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/admin-registrations.js"></script>
+</body>
+</html>

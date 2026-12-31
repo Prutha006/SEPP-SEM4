@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Order management</title>
+    <link rel="icon" href="assets/logos/logo.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<!-- data-role: who may open this page. data-page: the marked menu item. -->
+<body class="dashboard" data-role="admin" data-page="orders">
+<div class="dashboard-layout">
+
+    <!-- The sidebar and the top bar are filled in by js/layout.js -->
+    <aside id="sidebar"></aside>
+
+    <div class="dashboard-main">
+        <header id="topbar"></header>
+
+        <main class="dash-content">
+            <div class="dash-heading">
+                <div><h1>Order management</h1><p class="muted"><span id="order-count"></span></p></div>
+
+            </div>
+
+            <div class="toolbar">
+                <input class="search-input" type="search" id="search" aria-label="Filter this list" placeholder="Filter this list">
+            </div>
+            <div class="toolbar" id="filters">
+                <button type="button" class="filter-button" data-filter="All" aria-pressed="true">All</button>
+                <button type="button" class="filter-button" data-filter="Pending" aria-pressed="false">Pending</button>
+                <button type="button" class="filter-button" data-filter="Import" aria-pressed="false">Import</button>
+                <button type="button" class="filter-button" data-filter="Export" aria-pressed="false">Export</button>
+                <button type="button" class="filter-button" data-filter="Approved" aria-pressed="false">Approved</button>
+                <button type="button" class="filter-button" data-filter="Shipped" aria-pressed="false">Shipped</button>
+                <button type="button" class="filter-button" data-filter="Delayed" aria-pressed="false">Delayed</button>
+                <button type="button" class="filter-button" data-filter="Delivered" aria-pressed="false">Delivered</button>
+                <button type="button" class="filter-button" data-filter="Rejected" aria-pressed="false">Rejected</button>
+            </div>
+
+            <div class="list-and-detail">
+                <div class="table-wrap">
+                    <table class="data-table" id="order-table">
+                        <thead><tr><th><button type="button" class="sort-button" data-sort="id">Order</button></th><th><button type="button" class="sort-button" data-sort="type">Type</button></th><th><button type="button" class="sort-button" data-sort="company">Customer</button></th><th><button type="button" class="sort-button" data-sort="product">Product</button></th><th><button type="button" class="sort-button" data-sort="date">Requested on</button></th><th><button type="button" class="sort-button" data-sort="status">Status</button></th></tr></thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+                <!-- Details of the chosen order -->
+                <section class="card detail-panel" id="order-panel" aria-live="polite"></section>
+            </div>
+        </main>
+    </div>
+</div>
+
+<script src="js/company.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/admin-orders.js"></script>
+</body>
+</html>

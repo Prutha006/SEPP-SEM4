@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login</title>
+    <link rel="icon" href="assets/logos/logo.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/forms.css">
+</head>
+<body data-page="login">
+
+<!-- The header is placed here by js/layout.js -->
+<header id="site-header"></header>
+
+<div class="login-page">
+
+    <!-- Left side: js/auth.js changes this text for each type of user -->
+    <aside class="login-info">
+        <div class="login-info-text">
+            <h2 id="info-heading"></h2>
+            <p id="info-text"></p>
+            <ul id="info-points"></ul>
+        </div>
+        <img src="assets/images/port-drawing.svg" alt="Drawing of a crane loading containers onto a ship">
+    </aside>
+
+    <!-- Right side: the form -->
+    <main class="login-form-side">
+        <div class="login-box">
+            <div class="role-tabs" role="group" aria-label="Type of login">
+                <button type="button" data-role="customer">Customer</button>
+                <button type="button" data-role="employee">Employee</button>
+                <button type="button" data-role="admin">Admin</button>
+            </div>
+
+            <h1 id="login-heading"></h1>
+            <p id="login-help"></p>
+            <p class="note" id="login-message" role="alert" hidden></p>
+
+            <form id="login-form" novalidate>
+                <div class="field">
+                    <label for="username" id="user-label"></label>
+                    <input type="text" id="username" name="username" autocomplete="username" required>
+                </div>
+                <div class="field">
+                    <label for="password">Password</label>
+                    <div class="password-box">
+                        <input type="password" id="password" name="password" autocomplete="current-password" required>
+                        <button type="button" data-toggle-password="password">Show</button>
+                    </div>
+                </div>
+                <div class="login-options">
+                    <label class="check-label"><input type="checkbox" id="remember">Remember me</label>
+                    <a href="forgot-password.html">Forgot password?</a>
+                </div>
+                <button type="submit" class="btn">Log in</button>
+            </form>
+
+            <!-- Remove this box if the demo logins should not be visible -->
+            <div class="note demo-login"><strong>Demo login:</strong> <span id="demo-text"></span></div>
+
+            <p class="login-extra" id="customer-extra">New customer? <a href="terms.html"><strong>Register as a customer</strong></a><br>Sent a request already? <a href="registration-status.html">Check its status</a></p>
+            <p class="login-extra" id="employee-extra" hidden>Employee accounts are created by the Admin. Contact the Admin if you do not have one.</p>
+        </div>
+    </main>
+</div>
+
+<script src="js/company.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

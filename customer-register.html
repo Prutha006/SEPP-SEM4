@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Customer registration</title>
+    <meta name="description" content="Customer registration.">
+    <link rel="icon" href="assets/logos/logo.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/forms.css">
+</head>
+<body data-page="register">
+
+<!-- The header is placed here by js/layout.js -->
+<header id="site-header"></header>
+
+<main>
+    <div class="container register-layout">
+        <div>
+            <h1>Customer registration</h1>
+            <ol class="register-steps">
+                <li>1. Terms and conditions</li>
+                <li aria-current="step">2. Your details</li>
+                <li>3. Request status</li>
+            </ol>
+            <p>Fill in every field unless it is marked optional.</p>
+        </div>
+        <!-- novalidate: our own messages from js/main.js are shown, not the browser's -->
+        <form class="card register-card" id="register-form" novalidate>
+            <fieldset>
+                <legend>Your details</legend>
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="name">Representative name</label>
+                        <input type="text" id="name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="field">
+                        <label for="email">Email address</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </div>
+                    <div class="field">
+                        <label for="phone">Contact number</label>
+                        <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+91 90000 00000" required>
+                    </div>
+                    <div class="field"><label for="country">Country</label>
+                        <select id="country" name="country" required data-message="Choose a country">
+                        <option value="">Choose a country</option>
+                        <option>Australia</option>
+                        <option>Brazil</option>
+                        <option>Canada</option>
+                        <option>Germany</option>
+                        <option>India</option>
+                        <option>Italy</option>
+                        <option>Japan</option>
+                        <option>Kenya</option>
+                        <option>Netherlands</option>
+                        <option>Oman</option>
+                        <option>Saudi Arabia</option>
+                        <option>Singapore</option>
+                        <option>South Africa</option>
+                        <option>South Korea</option>
+                        <option>United Arab Emirates</option>
+                        <option>United Kingdom</option>
+                        <option>United States</option>
+                        <option>Vietnam</option>
+                        <option>Other</option>
+                        </select></div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Your company</legend>
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="company">Company name</label>
+                        <input type="text" id="company" name="company" autocomplete="organization" required>
+                    </div>
+                    <div class="field"><label for="businessType">Business type</label>
+                        <select id="businessType" name="businessType" required data-message="Choose a business type">
+                        <option value="">Choose a type</option>
+                        <option>Manufacturer</option>
+                        <option>Wholesaler</option>
+                        <option>Distributor</option>
+                        <option>Retailer</option>
+                        <option>Other</option>
+                        </select></div>
+                    <div class="field field-wide">
+                        <label for="address">Business address</label>
+                        <textarea id="address" name="address" rows="2" autocomplete="street-address" required></textarea>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>What you want to trade</legend>
+                <div class="form-grid">
+                    <div class="field"><label for="requirement">Requirement</label>
+                        <select id="requirement" name="requirement" required data-message="Choose import, export or both">
+                        <option value="">Choose one</option>
+                        <option>Import into India</option>
+                        <option>Export from India</option>
+                        <option>Both</option>
+                        </select></div>
+                    <div class="field">
+                        <label for="products">Products of interest</label>
+                        <input type="text" id="products" name="products" placeholder="For example cotton textiles, spices" required>
+                    </div>
+                    <div class="field field-wide">
+                        <label for="info">Additional business information (optional)</label>
+                        <textarea id="info" name="info" rows="3" placeholder="Expected quantity, certificates you need, preferred port"></textarea>
+                    </div>
+                </div>
+            </fieldset>
+
+            <div class="button-row">
+                <button type="submit" class="btn">Send registration request</button>
+                <a class="btn btn-outline" href="terms.html">Back to terms</a>
+            </div>
+        </form>
+    </div>
+</main>
+
+<!-- The footer is placed here by js/layout.js -->
+<footer id="site-footer"></footer>
+
+<script src="js/company.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/register.js"></script>
+</body>
+</html>

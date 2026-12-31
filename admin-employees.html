@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Employee management</title>
+    <link rel="icon" href="assets/logos/logo.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<!-- data-role: who may open this page. data-page: the marked menu item. -->
+<body class="dashboard" data-role="admin" data-page="employees">
+<div class="dashboard-layout">
+
+    <!-- The sidebar and the top bar are filled in by js/layout.js -->
+    <aside id="sidebar"></aside>
+
+    <div class="dashboard-main">
+        <header id="topbar"></header>
+
+        <main class="dash-content">
+            <div class="dash-heading">
+                <div><h1>Employee management</h1><p class="muted">Add employees and manage their accounts.</p></div>
+                <button type="button" class="btn" id="add-button">Add employee</button>
+            </div>
+
+            <div class="toolbar">
+                <input class="search-input" type="search" id="search" aria-label="Search employees" placeholder="Search by name, ID, designation or email">
+                <select id="department-filter" aria-label="Department"><option value="">All departments</option><option>Import</option><option>Export</option><option>Finance</option><option>Customer Service</option></select>
+                <select id="status-filter" aria-label="Status"><option value="">All statuses</option><option>Active</option><option>Inactive</option></select>
+            </div>
+
+            <div class="table-wrap">
+                <table class="data-table" id="employee-table">
+                    <thead><tr><th><button type="button" class="sort-button" data-sort="id">ID</button></th><th><button type="button" class="sort-button" data-sort="name">Name</button></th><th><button type="button" class="sort-button" data-sort="department">Department</button></th><th><button type="button" class="sort-button" data-sort="designation">Designation</button></th><th>Contact number</th><th><button type="button" class="sort-button" data-sort="joined">Joined</button></th><th><button type="button" class="sort-button" data-sort="status">Status</button></th><th>Actions</th></tr></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+
+            <!-- Window to add or edit an employee -->
+            <dialog class="modal" id="employee-window" aria-labelledby="window-title">
+                <h2 id="window-title">Add employee</h2>
+                <form id="employee-form" novalidate>
+                    <div class="form-grid">
+                        <div class="field">
+                            <label for="name">Employee name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="field">
+                            <label for="department">Department</label>
+                            <select id="department" name="department" required data-message="Choose a department"><option value="">Choose a department</option><option>Import</option><option>Export</option><option>Finance</option><option>Customer Service</option></select>
+                        </div>
+                        <div class="field">
+                            <label for="designation">Designation (role)</label>
+                            <input type="text" id="designation" name="designation" placeholder="For example Export Executive" required>
+                        </div>
+                        <div class="field">
+                            <label for="joined">Joining date</label>
+                            <input type="date" id="joined" name="joined" required>
+                        </div>
+                        <div class="field">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="field">
+                            <label for="phone">Contact number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+91 90000 00000" required>
+                        </div>
+                        <div class="field">
+                            <label for="username">Username</label>
+                            <input type="text" id="username" name="username" autocomplete="off" required>
+                        </div>
+                        <div class="field">
+                            <label for="password">Password</label>
+                            <input type="text" id="password" name="password" autocomplete="off" required>
+                        </div>
+                    </div>
+                    <br>
+                    <button type="button" class="btn btn-outline btn-small" id="generate-button">Create username and password</button>
+                    <div class="button-row">
+                        <button type="submit" class="btn">Save employee</button>
+                        <button type="button" class="btn btn-outline" id="cancel-button">Cancel</button>
+                    </div>
+                </form>
+            </dialog>
+        </main>
+    </div>
+</div>
+
+<script src="js/company.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/admin-employees.js"></script>
+</body>
+</html>

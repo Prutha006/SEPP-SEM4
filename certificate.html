@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Certificate</title>
+    <meta name="description" content="Details of one certificate.">
+    <link rel="icon" href="assets/logos/logo.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/public.css">
+</head>
+<body data-page="certifications">
+
+<!-- The header is placed here by js/layout.js -->
+<header id="site-header"></header>
+
+<main>
+    <!-- js/public.js fills this page. The address decides which certificate
+         is shown, for example certificate.html?id=iso -->
+    <section class="section" id="certificate-page">
+        <div class="container">
+            <p><a href="certifications.html">All certificates</a></p>
+            <h1 id="certificate-title"></h1>
+            <p class="lead" id="certificate-about"></p>
+
+            <div class="two-columns">
+                <div class="certificate certificate-large">
+                    <div class="certificate-inner">
+                        <img class="certificate-seal" src="assets/images/seal.svg" alt="">
+                        <h2 id="certificate-short"></h2>
+                        <dl class="details" id="certificate-details"></dl>
+                        <p class="sample-text">Sample for a student project. Not a real certificate.</p>
+                    </div>
+                </div>
+                <div>
+                    <h2>What it means for you</h2>
+                    <p id="certificate-for-you"></p>
+                    <div class="button-row no-print">
+                        <a class="btn" href="certifications.html" data-demo-link="Sample link. The certificate PDF is not part of this demo.">Download certificate (PDF)</a>
+                    </div>
+                    <br>
+                    <h3>Other certificates</h3>
+                    <ul id="other-certificates"></ul>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- The footer is placed here by js/layout.js -->
+<footer id="site-footer"></footer>
+
+<script src="js/company.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/public.js"></script>
+</body>
+</html>

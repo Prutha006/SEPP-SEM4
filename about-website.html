@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About this website and disclaimer</title>
+    <meta name="description" content="What this website is, how it works and what is not real.">
+    <link rel="icon" href="assets/logos/logo.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/public.css">
+</head>
+<body data-page="about">
+
+<!-- The header is placed here by js/layout.js -->
+<header id="site-header"></header>
+
+<main>
+    <section class="page-heading">
+        <div class="container">
+            <h1>About this website</h1>
+            <p>What this website is for, how it works, and what is real and not real in it.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container text-page">
+            <h2>What this is</h2>
+            <p>This website is a semester project for the subject Software Engineering Principles and Practices. It shows how an import and export company could manage customers, orders, shipments, complaints and money in one system.</p>
+
+            <h2>Disclaimer</h2>
+            <div class="note note-warning">
+                <p><span data-company="name">IEMCO</span> is not a real company. It does not buy, sell or ship anything.</p>
+                <p>People, customers, orders, certificates and amounts of money on this website are made-up samples. Any match with a real person or company is by chance.</p>
+                Government bodies and standards such as DGFT, FIEO, CBIC, APEDA and ISO are named only to make the example realistic. They have no link with this project.
+            </div>
+
+            <h2>How the system works</h2>
+            <ol>
+                <li>A visitor reads the <a href="terms.html">terms</a> and sends a registration request.</li>
+                <li>The Admin approves or rejects the request. An approved customer receives login details.</li>
+                <li>The customer sends an import or export order request.</li>
+                <li>The Admin reviews the order. Import orders go to the Import Manager and export orders go to the Export Manager.</li>
+                <li>The manager arranges shipping and updates the status until delivery.</li>
+                <li>Customer Service handles problems. A refund or compensation request that it cannot settle goes to the Admin.</li>
+                <li>The Finance Manager pays approved amounts and reports to the Admin.</li>
+            </ol>
+
+            <h2>Who uses it</h2>
+            <div class="table-wrap">
+                <table class="data-table">
+                    <thead><tr><th>User</th><th>Where to log in</th></tr></thead>
+                    <tbody>
+                        <tr><td>Customer</td><td><a href="login.html?role=customer">Customer login</a></td></tr>
+                        <tr><td>Import, Export, Finance and Customer Service</td><td><a href="login.html?role=employee">Employee login</a></td></tr>
+                        <tr><td>Admin</td><td><a href="login.html?role=admin">Admin login</a></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2>Your information</h2>
+            <p>There is no server and no database. Anything you type is saved only in your own browser and is not sent to anyone. Do not enter real passwords or private information. The Admin can remove all saved data in Settings.</p>
+
+            <h2>What is not included</h2>
+            <ul>
+                <li>PDF documents. Their links show a short message.</li>
+                <li>Emails, payments and live shipment tracking.</li>
+                <li>Warehouse management, which is planned for later.</li>
+            </ul>
+
+            <h2>Made with</h2>
+            <p>HTML, CSS and JavaScript, without a framework. The fonts are Source Serif 4 and Source Sans 3 from Google Fonts.</p>
+        </div>
+    </section>
+</main>
+
+<!-- The footer is placed here by js/layout.js -->
+<footer id="site-footer"></footer>
+
+<script src="js/company.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/layout.js"></script>
+</body>
+</html>

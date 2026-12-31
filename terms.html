@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Terms and conditions</title>
+    <meta name="description" content="Terms and conditions.">
+    <link rel="icon" href="assets/logos/logo.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/forms.css">
+</head>
+<body data-page="register">
+
+<!-- The header is placed here by js/layout.js -->
+<header id="site-header"></header>
+
+<main>
+    <div class="container register-layout">
+        <div>
+            <h1>Customer registration</h1>
+            <ol class="register-steps">
+                <li aria-current="step">1. Terms and conditions</li>
+                <li>2. Your details</li>
+                <li>3. Request status</li>
+            </ol>
+            <p>You can use the customer portal only after the Admin approves your request.</p>
+        </div>
+        <div class="card register-card">
+            <h2>Before you register</h2>
+            <p><span data-company="name">IEMCO</span> arranges import and export orders for registered companies. You can read more <a href="about.html">about us</a> and check our <a href="certifications.html">certificates</a> first.</p>
+
+            <h2>Business terms and conditions</h2>
+            <ol class="terms-list">
+                <li>All company details you give must be true. We may check them.</li>
+                <li>Your account is for your company only. Do not share the password outside it.</li>
+                <li>Every order is reviewed before it is accepted. We may decline an order and will give a reason.</li>
+                <li>Goods must be legal to trade in both countries and must be declared correctly.</li>
+                <li>Prices, delivery terms and payment dates are agreed in writing for each order.</li>
+                <li>Delivery dates are estimates. Customs, weather or port delays can change them.</li>
+                <li>Report damaged or missing goods to Customer Service within 7 days of delivery.</li>
+                <li>Refund and compensation requests are decided by the Admin after a review.</li>
+                <li>Your information is used only for your registration and your orders.</li>
+            </ol>
+            <p class="muted">Sample terms for a student project. They are not legal advice or a real contract.</p>
+
+            <label class="check-label"><input type="checkbox" id="accept-terms"><strong>I have read and accept these terms</strong></label>
+            <br><br>
+            <button type="button" class="btn" id="continue-button" disabled>Continue to your details</button>
+        </div>
+    </div>
+</main>
+
+<!-- The footer is placed here by js/layout.js -->
+<footer id="site-footer"></footer>
+
+<script src="js/company.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/register.js"></script>
+</body>
+</html>

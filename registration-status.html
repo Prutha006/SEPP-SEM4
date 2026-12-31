@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Registration status</title>
+    <meta name="description" content="Registration status.">
+    <link rel="icon" href="assets/logos/logo.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/forms.css">
+</head>
+<body data-page="register">
+
+<!-- The header is placed here by js/layout.js -->
+<header id="site-header"></header>
+
+<main>
+    <div class="container register-layout">
+        <div>
+            <h1>Customer registration</h1>
+            <ol class="register-steps">
+                <li>1. Terms and conditions</li>
+                <li>2. Your details</li>
+                <li aria-current="step">3. Request status</li>
+            </ol>
+            <p>The Admin decides on each request. When yours is approved, your login details appear on this page.</p>
+        </div>
+        <div class="card register-card">
+            <div id="sent-message" hidden>
+                <div class="note note-success">Your request has been sent. Keep the request number to check the status later.</div>
+                <br>
+            </div>
+
+            <!-- js/register.js shows the request here -->
+            <div id="status-result" aria-live="polite" hidden></div>
+            <br>
+
+            <h2>Check a request</h2>
+            <form id="status-form" novalidate>
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="number">Request number</label>
+                        <input type="text" id="number" name="number" placeholder="REG-2026-0130" required>
+                    </div>
+                    <div class="field">
+                        <label for="email">Email address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+                <br>
+                <button type="submit" class="btn">Check status</button>
+            </form>
+        </div>
+    </div>
+</main>
+
+<!-- The footer is placed here by js/layout.js -->
+<footer id="site-footer"></footer>
+
+<script src="js/company.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/register.js"></script>
+</body>
+</html>

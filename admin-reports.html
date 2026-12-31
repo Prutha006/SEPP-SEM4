@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reports</title>
+    <link rel="icon" href="assets/logos/logo.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<!-- data-role: who may open this page. data-page: the marked menu item. -->
+<body class="dashboard" data-role="admin" data-page="reports">
+<div class="dashboard-layout">
+
+    <!-- The sidebar and the top bar are filled in by js/layout.js -->
+    <aside id="sidebar"></aside>
+
+    <div class="dashboard-main">
+        <header id="topbar"></header>
+
+        <main class="dash-content">
+            <div class="dash-heading">
+                <div><h1>Reports</h1><p class="muted">Open a report to read it and mark it as reviewed.</p></div>
+                <button type="button" class="btn btn-outline" id="print-button">Print this list</button>
+            </div>
+
+            <div class="table-wrap">
+                <table class="data-table" id="report-table">
+                    <thead><tr><th>Report</th><th>Title</th><th>From</th><th>Date</th><th>Status</th></tr></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+
+            <section class="card no-print">
+                <h2>Download data</h2>
+                <p>These files are made from the data in the system and open in Excel.</p>
+                <div class="button-row">
+                    <button type="button" class="btn" id="download-orders">Download orders</button>
+                    <button type="button" class="btn" id="download-customers">Download customers</button>
+                    <button type="button" class="btn" id="download-finance">Download finance</button>
+                </div>
+            </section>
+        </main>
+    </div>
+</div>
+
+<script src="js/company.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/admin-reports.js"></script>
+</body>
+</html>

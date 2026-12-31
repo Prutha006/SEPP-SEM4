@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Settings</title>
+    <link rel="icon" href="assets/logos/logo.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<!-- data-role: who may open this page. data-page: the marked menu item. -->
+<body class="dashboard" data-role="admin" data-page="settings">
+<div class="dashboard-layout">
+
+    <!-- The sidebar and the top bar are filled in by js/layout.js -->
+    <aside id="sidebar"></aside>
+
+    <div class="dashboard-main">
+        <header id="topbar"></header>
+
+        <main class="dash-content">
+            <div class="dash-heading">
+                <div><h1>Profile and settings</h1><p class="muted">Your account and the demo data.</p></div>
+
+            </div>
+
+            <div class="dash-columns">
+                <form class="card" id="profile-form" novalidate>
+                    <h2>Profile</h2>
+                    <div class="form-grid">
+                        <div class="field">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="field">
+                            <label for="designation">Designation</label>
+                            <input type="text" id="designation" name="designation" required>
+                        </div>
+                        <div class="field">
+                            <label for="username">Username</label>
+                            <input type="text" id="username" name="username" autocomplete="username" required>
+                        </div>
+                        <div class="field">
+                            <label for="phone">Contact number</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="field field-wide">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    <br><button type="submit" class="btn">Save profile</button>
+                </form>
+
+                <form class="card" id="password-form" novalidate>
+                    <h2>Password</h2>
+                    <div class="form-grid">
+                        <div class="field field-wide">
+                            <label for="current">Current password</label>
+                            <input type="password" id="current" name="current" autocomplete="current-password" required>
+                        </div>
+                        <div class="field">
+                            <label for="next">New password</label>
+                            <input type="password" id="next" name="next" autocomplete="new-password" required>
+                        </div>
+                        <div class="field">
+                            <label for="repeat">New password again</label>
+                            <input type="password" id="repeat" name="repeat" autocomplete="new-password" required>
+                        </div>
+                    </div>
+                    <br><button type="submit" class="btn">Change password</button>
+                </form>
+
+                <form class="card" id="alert-form">
+                    <h2>Email me about</h2>
+                    <p class="muted">Your choices are saved, but this demo does not send emails.</p>
+                    <label class="check-label"><input type="checkbox" name="registrations">New registrations</label><br>
+                    <label class="check-label"><input type="checkbox" name="orders">New orders</label><br>
+                    <label class="check-label"><input type="checkbox" name="complaints">Escalated complaints</label><br>
+                    <label class="check-label"><input type="checkbox" name="finance">Finance reports</label>
+                </form>
+
+                <section class="card">
+                    <h2>Demo data</h2>
+                    <p>Use this before a presentation. It removes your changes and brings the sample data back.</p>
+                    <button type="button" class="btn btn-reject" id="reset-button">Reset demo data</button>
+                </section>
+            </div>
+        </main>
+    </div>
+</div>
+
+<script src="js/company.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/admin-settings.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer Follow-ups | IEMCO</title><link rel="icon" href="assets/logos/logo.svg">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/forms.css"><link rel="stylesheet" href="css/admin.css"></head>
+<body class="dashboard" data-role="account" data-page="followups">
+<div class="dashboard-layout"><aside id="sidebar"></aside><div class="dashboard-main"><header id="topbar"></header><main class="dash-content">
+<div class="dash-heading"><div><h1>Customer follow-ups</h1><p class="muted">Record and review follow-up actions for customer accounts.</p></div></div>
+<section class="card"><h2>Add a follow-up note</h2><form id="account-followup-form" class="form-grid"><div class="field"><label for="followup-customer">Customer</label><select id="followup-customer" required></select></div><div class="field"><label for="followup-date">Follow-up date</label><input id="followup-date" type="date" required></div><div class="field field-wide"><label for="followup-note">Discussion / action note</label><textarea id="followup-note" rows="3" required placeholder="Enter the customer discussion or next action"></textarea></div><div class="field field-wide"><button class="btn" type="submit">Save follow-up</button></div></form></section>
+<section class="card"><h2>Follow-up history</h2><div class="table-wrap"><table class="data-table"><thead><tr><th>Date</th><th>Customer</th><th>Note / next action</th><th>Status</th><th>Action</th></tr></thead><tbody id="account-followups"></tbody></table></div></section>
+</main></div></div>
+<script src="js/company.js"></script><script src="js/data.js"></script><script src="js/main.js"></script><script src="js/layout.js"></script><script src="js/admin.js"></script><script src="js/account.js"></script>
+</body></html>
